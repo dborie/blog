@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 710 460" width="710" height="460" role="img" aria-label="A smaller circle, the fields a proxy needs, sits almost entirely inside a larger circle, the fields you index. A thin sliver of the proxy sticks out, and the index has plenty of area of its own.">
+  <title>The proxy draws almost everything from the indexed fields</title>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <g fill="none" stroke="currentColor" stroke-width="6">
+      <circle cx="315" cy="230" r="120"/>
+      <circle cx="380" cy="230" r="150"/>
+    </g>
+    <g fill="currentColor" font-size="24" font-weight="800" letter-spacing="3">
+      <text x="185" y="238" text-anchor="end">PROXY</text>
+      <text x="540" y="238" text-anchor="start">INDEX</text>
+    </g>
+  </g>
+</svg>

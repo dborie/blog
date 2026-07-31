@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" width="720" height="560" role="img" aria-label="The data triangle with each edge resolved: the volume-speed edge served by the index only, the completeness-speed edge by a few reads from storage, the completeness-volume edge by streaming from storage.">
+  <title>Each edge of the triangle, served</title>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="middle">
+
+    <path d="M360 90 L570 455 L150 455 Z"
+          fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="miter"/>
+
+    <g fill="currentColor">
+      <circle cx="360" cy="90"  r="11"/>
+      <circle cx="150" cy="455" r="11"/>
+      <circle cx="570" cy="455" r="11"/>
+    </g>
+
+    <!-- Vertices step back, the edges take the light -->
+    <g fill="var(--muted, #71717a)" font-size="18" font-weight="700" letter-spacing="2">
+      <text x="360" y="58">COMPLETENESS</text>
+      <text x="150" y="502">VOLUME</text>
+      <text x="570" y="502">SPEED</text>
+    </g>
+
+    <g fill="currentColor" font-size="20" font-weight="800" letter-spacing="3">
+      <text x="284" y="296" transform="rotate(-60 284 290)">STORAGE &#183; STREAM</text>
+      <text x="436" y="296" transform="rotate(60 436 290)">STORAGE &#183; FEW GETS</text>
+      <text x="360" y="432">INDEX ONLY</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" width="640" height="330" role="img" aria-label="Wireframe of an export dialog: a download being prepared in the background, with a progress bar and a notification message.">
+  <title>Export</title>
+  <!-- Browser window -->
+  <rect x="10" y="10" width="620" height="300" rx="10" fill="var(--card-bg, #fafafa)" stroke="currentColor" stroke-width="3"/>
+  <g fill="var(--muted, #71717a)">
+    <circle cx="34" cy="30" r="4"/>
+    <circle cx="52" cy="30" r="4"/>
+    <circle cx="70" cy="30" r="4"/>
+  </g>
+  <path d="M10 48 H630" stroke="var(--border, #e4e4e7)" stroke-width="2"/>
+
+  <!-- Export dialog -->
+  <rect x="180" y="78" width="280" height="176" rx="10" fill="none" stroke="currentColor" stroke-width="3"/>
+
+  <!-- Download icon -->
+  <g stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M320 102 V140"/>
+    <path d="M320 140 l-13 -13 M320 140 l13 -13"/>
+    <path d="M282 150 v12 h76 v-12"/>
+  </g>
+
+  <!-- Progress, barely started -->
+  <rect x="220" y="184" width="200" height="8" rx="4" fill="var(--border, #e4e4e7)"/>
+  <rect x="220" y="184" width="52" height="8" rx="4" fill="currentColor"/>
+
+  <!-- "We'll email you when it's ready" -->
+  <g fill="var(--muted, #71717a)">
+    <rect x="240" y="210" width="160" height="8" rx="3"/>
+    <rect x="262" y="226" width="116" height="8" rx="3"/>
+  </g>
+
+</svg>

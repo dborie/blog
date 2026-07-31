@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340" role="img" aria-label="A line drawing of a house, dimmed and blurred, with a sharp spotlight circle on one corner. Inside the circle, the isolated fragment is just a few meaningless lines.">
+  <title>An aggregate: a zoomed fragment loses the meaning</title>
+  <defs>
+    <filter id="czoom-blur" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="2.2"/>
+    </filter>
+    <clipPath id="czoom-clip">
+      <circle cx="420" cy="160" r="55"/>
+    </clipPath>
+    <!-- The whole drawing only makes sense complete -->
+    <g id="czoom-house" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round">
+      <path d="M240 160 H400 V300 H240 Z"/>
+      <path d="M220 160 L320 80 L420 160"/>
+      <path d="M300 300 V230 H340 V300"/>
+      <rect x="262" y="190" width="32" height="32"/>
+      <rect x="346" y="190" width="32" height="32"/>
+    </g>
+  </defs>
+
+  <!-- Everything outside the reading circle: dimmed and blurred -->
+  <use href="#czoom-house" opacity="0.22" filter="url(#czoom-blur)"/>
+
+  <!-- What you chose to look at: sharp, and meaningless alone -->
+  <g clip-path="url(#czoom-clip)">
+    <use href="#czoom-house"/>
+  </g>
+  <circle cx="420" cy="160" r="55" fill="none" stroke="currentColor" stroke-width="5"/>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img" aria-label="A strip of identical entity cards fading out on both sides, with a frame around the few in the middle: one page of independent units reads fine while the strip continues forever.">
+  <title>Independent entities: any slice reads fine</title>
+  <!-- One card per entity; the strip runs past both edges and fades out.
+       The framed middle is "the page you are reading". -->
+  <g>
+    <g opacity="0.18" transform="translate(-125,50)">
+      <rect width="110" height="190" rx="10" fill="none" stroke="currentColor" stroke-width="3.5"/>
+      <rect x="16" y="24" width="58" height="11" rx="3" fill="currentColor"/>
+      <rect x="16" y="52" width="70" height="9" rx="3" fill="var(--muted, #71717a)"/>
+      <rect x="16" y="72" width="48" height="9" rx="3" fill="var(--muted, #71717a)"/>
+    </g>
+    <g opacity="0.45" transform="translate(5,50)">
+      <rect width="110" height="190" rx="10" fill="none" stroke="currentColor" stroke-width="3.5"/>
+      <rect x="16" y="24" width="58" height="11" rx="3" fill="currentColor"/>
+      <rect x="16" y="52" width="70" height="9" rx="3" fill="var(--muted, #71717a)"/>
+      <rect x="16" y="72" width="48" height="9" rx="3" fill="var(--muted, #71717a)"/>
+    </g>
+    <g transform="translate(135,50)">
+      <rect width="110" height="190" rx="10" fill="none" stroke="currentColor" stroke-width="3.5"/>
+      <rect x="16" y="24" width="58" height="11" rx="3" fill="currentColor"/>
+      <rect x="16" y="52" width="70" height="9" rx="3" fill="var(--muted, #71717a)"/>
+      <rect x="16" y="72" width="48" height="9" rx="3" fill="var(--muted, #71717a)"/>
+    </g>
+    <g transform="translate(265,50)">
+      <rect width="110" height="190" rx="10" fill="none" stroke="currentColor" stroke-width="3.5"/>
+      <rect x="16" y="24" width="58" height="11" rx="3" fill="currentColor"/>
+      <rect x="16" y="52" width="70" height="9" rx="3" fill="var(--muted, #71717a)"/>
+      <rect x="16" y="72" width="48" height="9" rx="3" fill="var(--muted, #71717a)"/>
+    </g>
+    <g transform="translate(395,50)">
+      <rect width="110" height="190" rx="10" fill="none" stroke="currentColor" stroke-width="3.5"/>
+      <rect x="16" y="24" width="58" height="11" rx="3" fill="currentColor"/>
+      <rect x="16" y="52" width="70" height="9" rx="3" fill="var(--muted, #71717a)"/>
+      <rect x="16" y="72" width="48" height="9" rx="3" fill="var(--muted, #71717a)"/>
+    </g>
+    <g opacity="0.45" transform="translate(525,50)">
+      <rect width="110" height="190" rx="10" fill="none" stroke="currentColor" stroke-width="3.5"/>
+      <rect x="16" y="24" width="58" height="11" rx="3" fill="currentColor"/>
+      <rect x="16" y="52" width="70" height="9" rx="3" fill="var(--muted, #71717a)"/>
+      <rect x="16" y="72" width="48" height="9" rx="3" fill="var(--muted, #71717a)"/>
+    </g>
+    <g opacity="0.18" transform="translate(655,50)">
+      <rect width="110" height="190" rx="10" fill="none" stroke="currentColor" stroke-width="3.5"/>
+      <rect x="16" y="24" width="58" height="11" rx="3" fill="currentColor"/>
+      <rect x="16" y="52" width="70" height="9" rx="3" fill="var(--muted, #71717a)"/>
+      <rect x="16" y="72" width="48" height="9" rx="3" fill="var(--muted, #71717a)"/>
+    </g>
+  </g>
+  <!-- The page you are actually reading -->
+  <rect x="121" y="36" width="398" height="218" rx="14" fill="none" stroke="currentColor" stroke-width="5"/>
+</svg>

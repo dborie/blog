@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 640" width="720" height="640" role="img" aria-label="The data triangle: completeness, volume and speed at the vertices — pick two.">
+  <title>The data triangle — pick two</title>
+  <!-- Drawn in currentColor + var(--muted) on purpose: when this SVG is inlined
+       into the page by build.js, it inherits the site theme (light AND dark,
+       including the toggle) with no logic of its own. Standalone fallbacks:
+       black strokes, zinc-500 muted. -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="middle">
+
+    <!-- The triangle: thick strokes, sharp miter corners -->
+    <path d="M360 100 L600 515.7 L120 515.7 Z"
+          fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="miter"/>
+
+    <!-- Round vertex markers -->
+    <g fill="currentColor">
+      <circle cx="360" cy="100"   r="13"/>
+      <circle cx="120" cy="515.7" r="13"/>
+      <circle cx="600" cy="515.7" r="13"/>
+    </g>
+
+    <!-- Vertex labels -->
+    <g fill="currentColor" font-size="27" font-weight="800" letter-spacing="3">
+      <text x="360" y="64">COMPLETENESS</text>
+      <text x="120" y="572">VOLUME</text>
+      <text x="600" y="572">SPEED</text>
+    </g>
+
+    <!-- The point of the whole article, dead center -->
+    <text x="360" y="392" fill="currentColor" font-size="34" font-weight="800" letter-spacing="6">PICK TWO</text>
+  </g>
+</svg>

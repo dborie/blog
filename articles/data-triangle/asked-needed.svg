@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" role="img" aria-label="A huge dashed rectangle labeled ASKED, almost empty, with a small solid rectangle labeled NEEDED in one corner.">
+  <title>What we asked for versus what the screen needed</title>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="3">
+    <rect x="30" y="30" width="660" height="240" rx="14" fill="none" stroke="var(--muted, #71717a)" stroke-width="3.5" stroke-dasharray="12 10"/>
+    <text x="662" y="66" text-anchor="end" fill="var(--muted, #71717a)">ASKED</text>
+
+    <g>
+      <rect x="66" y="186" width="130" height="56" rx="10" fill="none" stroke="currentColor" stroke-width="4"/>
+      <rect x="82" y="204" width="66" height="9" rx="3" fill="currentColor"/>
+      <rect x="82" y="221" width="44" height="9" rx="3" fill="var(--muted, #71717a)"/>
+      <text x="66" y="172" fill="currentColor">NEEDED</text>
+    </g>
+  </g>
+</svg>

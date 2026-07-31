@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" width="640" height="330" role="img" aria-label="Wireframe of a paginated list screen: a search bar, many rows each showing only a few fields, pagination at the bottom.">
+  <title>Paginated list</title>
+  <!-- Browser window -->
+  <rect x="10" y="10" width="620" height="300" rx="10" fill="var(--card-bg, #fafafa)" stroke="currentColor" stroke-width="3"/>
+  <g fill="var(--muted, #71717a)">
+    <circle cx="34" cy="30" r="4"/>
+    <circle cx="52" cy="30" r="4"/>
+    <circle cx="70" cy="30" r="4"/>
+  </g>
+  <path d="M10 48 H630" stroke="var(--border, #e4e4e7)" stroke-width="2"/>
+
+  <!-- Search bar -->
+  <rect x="30" y="64" width="380" height="28" rx="6" fill="none" stroke="var(--muted, #71717a)" stroke-width="2"/>
+  <g stroke="var(--muted, #71717a)" stroke-width="2" fill="none">
+    <circle cx="48" cy="77" r="5"/>
+    <path d="M52 81 l6 6"/>
+  </g>
+
+  <!-- Rows: a name and a couple of summary fields each -->
+  <g>
+    <path d="M30 106 H610 M30 146 H610 M30 186 H610 M30 226 H610 M30 266 H610" stroke="var(--border, #e4e4e7)" stroke-width="1.5"/>
+    <g fill="currentColor">
+      <rect x="30" y="120" width="130" height="12" rx="3"/>
+      <rect x="30" y="160" width="110" height="12" rx="3"/>
+      <rect x="30" y="200" width="145" height="12" rx="3"/>
+      <rect x="30" y="240" width="120" height="12" rx="3"/>
+    </g>
+    <g fill="var(--muted, #71717a)">
+      <rect x="210" y="120" width="80" height="12" rx="3"/>
+      <rect x="310" y="120" width="55" height="12" rx="3"/>
+      <rect x="210" y="160" width="65" height="12" rx="3"/>
+      <rect x="310" y="160" width="70" height="12" rx="3"/>
+      <rect x="210" y="200" width="85" height="12" rx="3"/>
+      <rect x="310" y="200" width="50" height="12" rx="3"/>
+      <rect x="210" y="240" width="70" height="12" rx="3"/>
+      <rect x="310" y="240" width="60" height="12" rx="3"/>
+    </g>
+    <g stroke="currentColor" stroke-width="2.5" fill="none">
+      <path d="M586 118 l9 8 -9 8"/>
+      <path d="M586 158 l9 8 -9 8"/>
+      <path d="M586 198 l9 8 -9 8"/>
+      <path d="M586 238 l9 8 -9 8"/>
+    </g>
+  </g>
+
+  <!-- Pagination -->
+  <g>
+    <circle cx="286" cy="288" r="5" fill="currentColor"/>
+    <circle cx="308" cy="288" r="5" fill="none" stroke="var(--muted, #71717a)" stroke-width="2"/>
+    <circle cx="330" cy="288" r="5" fill="none" stroke="var(--muted, #71717a)" stroke-width="2"/>
+    <circle cx="352" cy="288" r="5" fill="none" stroke="var(--muted, #71717a)" stroke-width="2"/>
+  </g>
+
+</svg>

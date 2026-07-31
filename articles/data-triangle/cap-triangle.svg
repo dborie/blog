@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 660" width="720" height="660" role="img" aria-label="The CAP theorem triangle: consistency, availability and partition tolerance at the vertices, pick two in the center. The diagram that made the trade-off famous, drawn exactly like the data triangle.">
+  <title>The CAP triangle — the original pick two</title>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="middle">
+
+    <path d="M360 100 L600 515.7 L120 515.7 Z"
+          fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="miter"/>
+
+    <g fill="currentColor">
+      <circle cx="360" cy="100"   r="13"/>
+      <circle cx="120" cy="515.7" r="13"/>
+      <circle cx="600" cy="515.7" r="13"/>
+    </g>
+
+    <g fill="currentColor" font-size="24" font-weight="800" letter-spacing="3">
+      <text x="360" y="64">CONSISTENCY</text>
+      <text x="120" y="568">AVAILABILITY</text>
+      <text x="600" y="568">PARTITION</text>
+      <text x="600" y="598">TOLERANCE</text>
+    </g>
+
+    <text x="360" y="392" fill="currentColor" font-size="34" font-weight="800" letter-spacing="6">PICK TWO</text>
+  </g>
+</svg>

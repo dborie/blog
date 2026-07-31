@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 200" width="720" height="200" role="img" aria-label="A timeline from 1985 onward: overnight reports, the data warehouse in 1992, then Lucene in 2000, S3 in 2006 and Elasticsearch in 2010. The pairwise needs were always there; the tools arrived one by one.">
+  <title>The tools arrived one by one</title>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <path d="M40 120 H666" stroke="currentColor" stroke-width="4"/>
+    <path d="M680 120 l-16 -7 v14 z" fill="currentColor"/>
+
+    <g fill="currentColor">
+      <circle cx="80"  cy="120" r="6"/>
+      <circle cx="213" cy="120" r="6"/>
+      <circle cx="365" cy="120" r="6"/>
+      <circle cx="479" cy="120" r="6"/>
+      <circle cx="555" cy="120" r="6"/>
+    </g>
+
+    <g fill="currentColor" font-size="15" font-weight="700" letter-spacing="1.5" text-anchor="middle">
+      <text x="118" y="62">OVERNIGHT REPORTS</text>
+      <text x="213" y="92">DATA WAREHOUSE</text>
+      <text x="365" y="62">LUCENE</text>
+      <text x="479" y="92">S3</text>
+      <text x="555" y="62">ELASTICSEARCH</text>
+    </g>
+
+    <g fill="var(--muted, #71717a)" font-size="15" font-family="ui-monospace, Consolas, monospace" text-anchor="middle">
+      <text x="80"  y="155">1985</text>
+      <text x="213" y="155">1992</text>
+      <text x="365" y="155">2000</text>
+      <text x="479" y="155">2006</text>
+      <text x="555" y="155">2010</text>
+    </g>
+  </g>
+</svg>
