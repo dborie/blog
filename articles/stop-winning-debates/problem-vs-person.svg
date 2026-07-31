@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" role="img" aria-label="Two meeting tables seen from above, the same two people across from each other at both. Left: their arrows aim at each other over an empty table, labeled opposition. Right: a box labeled problem sits on the table and both arrows aim at it, labeled cooperation.">
+  <title>Same seats, different target</title>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+
+    <path d="M360 30 V250" stroke="var(--border, #e4e4e7)" stroke-width="2"/>
+
+    <!-- opposition: across the table, aiming at each other -->
+    <rect x="80" y="95" width="200" height="90" rx="10" fill="none" stroke="currentColor" stroke-width="5"/>
+    <circle cx="180" cy="58"  r="17" fill="currentColor"/>
+    <circle cx="180" cy="222" r="17" fill="currentColor"/>
+    <g stroke="currentColor" stroke-width="5" fill="none">
+      <path d="M180 82 V116"/>
+      <path d="M180 198 V164"/>
+    </g>
+    <g fill="currentColor">
+      <path d="M180 132 l-8 -16 h16 z"/>
+      <path d="M180 148 l-8 16 h16 z"/>
+    </g>
+
+    <!-- cooperation: same seats, the problem lands on the table -->
+    <rect x="440" y="95" width="200" height="90" rx="10" fill="none" stroke="currentColor" stroke-width="5"/>
+    <circle cx="540" cy="58"  r="17" fill="currentColor"/>
+    <circle cx="540" cy="222" r="17" fill="currentColor"/>
+    <rect x="478" y="116" width="124" height="48" rx="9" fill="var(--card-bg, #fafafa)" stroke="currentColor" stroke-width="4.5"/>
+    <text x="540" y="146" text-anchor="middle" fill="currentColor" font-size="15" font-weight="800" letter-spacing="1.5">PROBLEM</text>
+    <g stroke="currentColor" stroke-width="5" fill="none">
+      <path d="M540 82 V96"/>
+      <path d="M540 198 V184"/>
+    </g>
+    <g fill="currentColor">
+      <path d="M540 112 l-8 -16 h16 z"/>
+      <path d="M540 168 l-8 16 h16 z"/>
+    </g>
+
+    <g fill="var(--muted, #71717a)" font-size="14" font-weight="600" letter-spacing="2" text-anchor="middle">
+      <text x="180" y="278">OPPOSITION</text>
+      <text x="540" y="278">COOPERATION</text>
+    </g>
+  </g>
+</svg>

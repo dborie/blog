@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" role="img" aria-label="Two arrows set out toward a problem box. One reaches it. The other bends mid-flight and curves down toward a row of watching dots, one of them squared, the boss. The audience turns cooperation into performance.">
+  <title>The audience bends the debate</title>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+
+    <rect x="540" y="55" width="130" height="110" rx="12" fill="none" stroke="currentColor" stroke-width="5"/>
+    <text x="605" y="118" text-anchor="middle" fill="currentColor" font-size="17" font-weight="800" letter-spacing="1.5">PROBLEM</text>
+
+    <!-- the arrow that stays on mission -->
+    <path d="M70 85 H505" stroke="currentColor" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M528 85 l-20 -9 v18 z" fill="currentColor"/>
+
+    <!-- the arrow that finds the audience -->
+    <path d="M70 145 C240 145 330 160 390 235" stroke="currentColor" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M398 248 l-6 -21 -15 12 z" fill="currentColor"/>
+
+    <!-- the audience, boss included -->
+    <g fill="var(--muted, #71717a)">
+      <circle cx="300" cy="290" r="12"/>
+      <circle cx="345" cy="290" r="12"/>
+      <rect x="378" y="277" width="26" height="26" rx="5"/>
+      <circle cx="435" cy="290" r="12"/>
+      <circle cx="480" cy="290" r="12"/>
+    </g>
+    <text x="390" y="330" text-anchor="middle" fill="var(--muted, #71717a)" font-size="13.5" font-weight="600" letter-spacing="2">AUDIENCE</text>
+  </g>
+</svg>

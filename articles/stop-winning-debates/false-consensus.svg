@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320" role="img" aria-label="Two dots below two option boxes A and B. Both arrows land on B, one of them after folding away from A. Box A stays dashed with a question mark, labeled never explored.">
+  <title>The false status quo: everyone lands on B, nobody looked inside A</title>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+
+    <!-- options -->
+    <rect x="130" y="45" width="150" height="90" rx="12" fill="none" stroke="var(--muted, #71717a)" stroke-width="4" stroke-dasharray="10 8"/>
+    <text x="205" y="102" text-anchor="middle" fill="var(--muted, #71717a)" font-size="34" font-weight="800">A?</text>
+    <rect x="440" y="45" width="150" height="90" rx="12" fill="none" stroke="currentColor" stroke-width="5"/>
+    <text x="515" y="102" text-anchor="middle" fill="currentColor" font-size="34" font-weight="800">B</text>
+
+    <!-- the two of us, both ending on B -->
+    <g fill="currentColor">
+      <circle cx="205" cy="265" r="16"/>
+      <circle cx="515" cy="265" r="16"/>
+    </g>
+    <path d="M515 242 V162" stroke="currentColor" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M515 152 l-10 18 h20 z" fill="currentColor"/>
+    <path d="M205 242 V212 Q205 197 220 197 H340 Q356 197 367 186 L417 136" stroke="currentColor" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M428 125 L422 145 L408 131 Z" fill="currentColor"/>
+
+    <text x="205" y="175" text-anchor="middle" fill="var(--muted, #71717a)" font-size="13.5" font-weight="600" letter-spacing="2">NEVER EXPLORED</text>
+  </g>
+</svg>

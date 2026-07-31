@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320" role="img" aria-label="Three panels. One: two dots firing arrows at each other, convince the other. Two: two dots both firing arrows down at a crowd of small dots, convince the crowd. Three: two dots firing arrows past each other into nothing, convince no one.">
+  <title>The three debates of opposition</title>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+
+    <g stroke="var(--border, #e4e4e7)" stroke-width="2">
+      <path d="M240 30 V270"/>
+      <path d="M480 30 V270"/>
+    </g>
+
+    <!-- 1: at each other -->
+    <g fill="currentColor">
+      <circle cx="65" cy="120" r="16"/>
+      <circle cx="175" cy="120" r="16"/>
+    </g>
+    <g stroke="currentColor" stroke-width="4.5" fill="none">
+      <path d="M88 112 H140"/>
+      <path d="M152 128 H100"/>
+    </g>
+    <g fill="currentColor">
+      <path d="M150 112 l-12 -5 v10 z"/>
+      <path d="M90 128 l12 -5 v10 z"/>
+    </g>
+
+    <!-- 2: at the crowd -->
+    <g fill="currentColor">
+      <circle cx="305" cy="90" r="16"/>
+      <circle cx="415" cy="90" r="16"/>
+    </g>
+    <g stroke="currentColor" stroke-width="4.5" fill="none">
+      <path d="M310 112 C315 160 335 185 352 198"/>
+      <path d="M410 112 C405 160 385 185 368 198"/>
+    </g>
+    <g fill="currentColor">
+      <path d="M358 202 l-13 -4 8 -11 z"/>
+      <path d="M362 202 l5 -12 8 8 z"/>
+    </g>
+    <g fill="var(--muted, #71717a)">
+      <circle cx="310" cy="235" r="9"/>
+      <circle cx="335" cy="235" r="9"/>
+      <circle cx="360" cy="235" r="9"/>
+      <circle cx="385" cy="235" r="9"/>
+      <circle cx="410" cy="235" r="9"/>
+    </g>
+
+    <!-- 3: past each other -->
+    <g fill="currentColor">
+      <circle cx="545" cy="140" r="16"/>
+      <circle cx="655" cy="105" r="16"/>
+    </g>
+    <g stroke="currentColor" stroke-width="4.5" fill="none">
+      <path d="M563 125 L620 70"/>
+      <path d="M638 120 L580 180"/>
+    </g>
+    <g fill="currentColor">
+      <path d="M627 63 l-13 3 5 12 z"/>
+      <path d="M573 187 l13 -3 -5 -12 z"/>
+    </g>
+
+    <g fill="var(--muted, #71717a)" font-size="13.5" font-weight="600" letter-spacing="1.5" text-anchor="middle">
+      <text x="120" y="298">CONVINCE THE OTHER</text>
+      <text x="360" y="298">CONVINCE THE CROWD</text>
+      <text x="600" y="298">CONVINCE NO ONE</text>
+    </g>
+  </g>
+</svg>
