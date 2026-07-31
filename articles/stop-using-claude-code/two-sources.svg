@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" role="img" aria-label="Diagram: every prop (your prompt, CLAUDE.md, skills, MCP tools, memory) feeds one box labeled context. Training and context are the only two arrows entering the model, whose intelligence is marked as fixed with a padlock.">
+  <title>Everything you configure feeds the same inlet</title>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+
+    <!-- the props, all funneling into context -->
+    <g fill="var(--muted, #71717a)" font-size="14" font-weight="600" text-anchor="end">
+      <text x="150" y="222">YOUR PROMPT</text>
+      <text x="150" y="252">CLAUDE.md</text>
+      <text x="150" y="282">SKILLS</text>
+      <text x="150" y="312">MCP TOOLS</text>
+      <text x="150" y="342">MEMORY</text>
+    </g>
+    <g stroke="var(--muted, #71717a)" stroke-width="2" fill="none">
+      <path d="M162 217 L238 265"/>
+      <path d="M162 247 L238 272"/>
+      <path d="M162 277 L238 279"/>
+      <path d="M162 307 L238 286"/>
+      <path d="M162 337 L238 293"/>
+    </g>
+
+    <!-- the two inlets -->
+    <g fill="none" stroke="currentColor" stroke-width="4">
+      <rect x="240" y="86" width="170" height="56" rx="10"/>
+      <rect x="240" y="250" width="170" height="56" rx="10"/>
+    </g>
+    <text x="325" y="112" text-anchor="middle" fill="currentColor" font-size="17" font-weight="800" letter-spacing="2">TRAINING</text>
+    <text x="325" y="132" text-anchor="middle" fill="var(--muted, #71717a)" font-size="11.5" font-weight="600" letter-spacing="2">BAKED IN</text>
+    <text x="325" y="276" text-anchor="middle" fill="currentColor" font-size="17" font-weight="800" letter-spacing="2">CONTEXT</text>
+    <text x="325" y="296" text-anchor="middle" fill="var(--muted, #71717a)" font-size="11.5" font-weight="600" letter-spacing="2">YOURS TO FILL</text>
+
+    <!-- arrows into the model -->
+    <g stroke="currentColor" stroke-width="3.5" fill="none">
+      <path d="M410 114 L508 176"/>
+      <path d="M410 278 L508 226"/>
+    </g>
+    <g fill="currentColor">
+      <path d="M518 182 L504 179 L509 170 Z"/>
+      <path d="M518 220 L508 231 L503 222 Z"/>
+    </g>
+
+    <!-- the model -->
+    <rect x="520" y="130" width="170" height="140" rx="12" fill="none" stroke="currentColor" stroke-width="5"/>
+    <g stroke="currentColor" stroke-width="3.5" fill="none">
+      <path d="M593 178 v-8 a12 12 0 0 1 24 0 v8"/>
+    </g>
+    <rect x="587" y="178" width="36" height="26" rx="5" fill="currentColor"/>
+    <text x="605" y="232" text-anchor="middle" fill="currentColor" font-size="15.5" font-weight="800" letter-spacing="1.5">INTELLIGENCE</text>
+    <text x="605" y="252" text-anchor="middle" fill="var(--muted, #71717a)" font-size="12" font-weight="600" letter-spacing="2">FIXED</text>
+  </g>
+</svg>

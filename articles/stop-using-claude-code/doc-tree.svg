@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380" role="img" aria-label="Side by side: the same document cards arranged as a tree under a README on the left, and stacked in a flat pile on the right. Same bricks, different structure. One path down the tree is highlighted.">
+  <title>Same documents: a tree you walk, a pile you scan</title>
+  <defs>
+    <g id="dt1c-m">
+      <rect width="64" height="44" rx="7" fill="none" stroke="var(--muted, #71717a)" stroke-width="2.5"/>
+      <rect x="10" y="9"  width="28" height="5" rx="2" fill="var(--muted, #71717a)"/>
+      <rect x="10" y="20" width="44" height="4" rx="2" fill="var(--muted, #71717a)"/>
+      <rect x="10" y="29" width="34" height="4" rx="2" fill="var(--muted, #71717a)"/>
+    </g>
+    <g id="dt1c-a">
+      <rect width="64" height="44" rx="7" fill="none" stroke="currentColor" stroke-width="3.5"/>
+      <rect x="10" y="9"  width="28" height="5" rx="2" fill="currentColor"/>
+      <rect x="10" y="20" width="44" height="4" rx="2" fill="currentColor"/>
+      <rect x="10" y="29" width="34" height="4" rx="2" fill="currentColor"/>
+    </g>
+  </defs>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+
+    <g fill="var(--muted, #71717a)" font-size="15" font-weight="600" letter-spacing="2" text-anchor="middle">
+      <text x="185" y="30">DOCUMENTATION</text>
+      <text x="545" y="30">SKILLS</text>
+    </g>
+    <path d="M370 40 V364" stroke="var(--border, #e4e4e7)" stroke-width="2"/>
+
+    <!-- The tree: same cards, structured. One walked path in full color. -->
+    <text x="185" y="52" text-anchor="middle" fill="var(--muted, #71717a)" font-size="11.5" font-weight="600" letter-spacing="1.5">README</text>
+
+    <g stroke="var(--muted, #71717a)" stroke-width="2.5" fill="none">
+      <path d="M185 100 L75 166"/>
+      <path d="M185 100 L295 166"/>
+      <path d="M185 210 L240 276"/>
+      <path d="M295 210 L330 276"/>
+    </g>
+    <g stroke="currentColor" stroke-width="4" fill="none">
+      <path d="M185 100 V166"/>
+      <path d="M185 210 L130 276"/>
+    </g>
+
+    <use href="#dt1c-a" x="153" y="56"/>
+    <use href="#dt1c-m" x="43"  y="166"/>
+    <use href="#dt1c-a" x="153" y="166"/>
+    <use href="#dt1c-m" x="263" y="166"/>
+    <use href="#dt1c-a" x="98"  y="276"/>
+    <use href="#dt1c-m" x="208" y="276"/>
+    <use href="#dt1c-m" x="298" y="276"/>
+
+    <!-- The pile: the exact same cards, no structure -->
+    <use href="#dt1c-m" x="473" y="56"/>
+    <use href="#dt1c-m" x="553" y="56"/>
+    <use href="#dt1c-m" x="473" y="108"/>
+    <use href="#dt1c-m" x="553" y="108"/>
+    <use href="#dt1c-m" x="473" y="160"/>
+    <use href="#dt1c-m" x="553" y="160"/>
+    <use href="#dt1c-m" x="473" y="212"/>
+    <use href="#dt1c-m" x="553" y="212"/>
+    <use href="#dt1c-m" x="473" y="264"/>
+    <use href="#dt1c-m" x="553" y="264"/>
+    <use href="#dt1c-m" x="473" y="316"/>
+    <use href="#dt1c-m" x="553" y="316"/>
+  </g>
+</svg>

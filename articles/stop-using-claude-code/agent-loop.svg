@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" role="img" aria-label="The agentic loop: you send a prompt to an LLM, the LLM calls tools on your system, results come back, the pair loops, and you get an answer. No magic, a loop.">
+  <title>An agent is a chatbot in a loop with tools</title>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+
+    <g fill="none" stroke="currentColor" stroke-width="4">
+      <rect x="40" y="120" width="130" height="60" rx="10"/>
+      <rect x="290" y="120" width="140" height="60" rx="10"/>
+      <rect x="550" y="120" width="140" height="60" rx="10"/>
+    </g>
+    <g fill="currentColor" font-size="20" font-weight="800" letter-spacing="2" text-anchor="middle">
+      <text x="105" y="157">YOU</text>
+      <text x="360" y="157">LLM</text>
+    </g>
+    <g text-anchor="middle">
+      <text x="620" y="148" fill="currentColor" font-size="16" font-weight="800" letter-spacing="1.5">YOUR</text>
+      <text x="620" y="168" fill="currentColor" font-size="16" font-weight="800" letter-spacing="1.5">SYSTEM</text>
+    </g>
+
+    <!-- prompt / answer -->
+    <g stroke="currentColor" stroke-width="3.5" fill="none">
+      <path d="M170 138 H278"/>
+      <path d="M278 162 H182"/>
+    </g>
+    <g fill="currentColor">
+      <path d="M288 138 l-12 -5 v10 z"/>
+      <path d="M172 162 l12 -5 v10 z"/>
+    </g>
+
+    <!-- tool call / result -->
+    <g stroke="currentColor" stroke-width="3.5" fill="none">
+      <path d="M430 138 H538"/>
+      <path d="M538 162 H442"/>
+    </g>
+    <g fill="currentColor">
+      <path d="M548 138 l-12 -5 v10 z"/>
+      <path d="M432 162 l12 -5 v10 z"/>
+    </g>
+
+    <!-- loop marker over the LLM/system pair -->
+    <g stroke="var(--muted, #71717a)" stroke-width="3" fill="none">
+      <path d="M455 84 a30 22 0 1 1 58 6"/>
+    </g>
+    <path d="M513 96 l4 -13 -14 4 z" fill="var(--muted, #71717a)"/>
+
+    <g font-size="13" font-weight="600" letter-spacing="2" fill="var(--muted, #71717a)" text-anchor="middle">
+      <text x="224" y="124">PROMPT</text>
+      <text x="230" y="185">ANSWER</text>
+      <text x="484" y="124">TOOL CALL</text>
+      <text x="490" y="185">RESULT</text>
+      <text x="484" y="66">LOOP</text>
+    </g>
+  </g>
+</svg>
