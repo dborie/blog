@@ -9,7 +9,7 @@ We often define intelligence as the ability to solve problems. There are two way
 
 ## Logic or knowledge
 
-The first one is logic. You start from what you have in front of you, you try something, you look at the result and you correct. You keep going like this until the problem is solved.
+The first one is logic. You start from what you have in front of you, and logic gives you an idea of how the problem could be solved. Then you test that idea. You try it, you look at the result, and when it doesn't work you use what you learned to come up with a better one. You use the [empirical method](https://en.wikipedia.org/wiki/Empirical_research) like this until the problem is solved.
 
 The second one is knowledge. Somebody already solved that problem and you learned how they did it, so all you have to do is repeat it.
 
@@ -91,8 +91,8 @@ Without the instructions, the same models solved it 13 times out of 39. Some of 
 
 [[bench:cube-with-without]]
 
-The models that succeed without instructions don't find a new way of solving a cube. In their reasoning they talk about the usual method and try to apply what they remember of it. Since they only remember parts of it, they fill the gaps with the other kind of intelligence, logic. They try something, look at the cube and correct, and they undo a lot of what they did.\
-A model following the instructions turns about 150 faces to solve a cube. A model that succeeds without them turns between 200 and more than 2,700.
+The models that succeed without instructions don't find a new way of solving a cube. In their reasoning they talk about the usual method and try to apply what they remember of it. Since they only remember parts of it, they have to fill the gaps themselves. The logic that is supposed to guide the empirical method is mostly missing, so what they do looks a lot like brute force. They try a lot, with little idea of what each try should achieve, and they undo much of what they did.\
+A model following the instructions turns about 150 faces to solve a cube. A model that succeeds without them turns between 200 and more than 2,700. One of them [solved the cube after 2,758 turns](/benchmarks/rubiks-cube/replay/?run=without-mistral5-low-dropped), when 18 were enough from where it started. Another one [needed 1 hour and 19 minutes](/benchmarks/rubiks-cube/replay/?run=without-deepseek41-none).
 
 Some runs ended in a funny way. One model had the instructions in its context. It turned 39 faces in less than two minutes and announced that the cube was solved, while almost nothing was in place.
 
