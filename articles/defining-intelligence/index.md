@@ -9,14 +9,14 @@ We often define intelligence as the ability to solve problems. There are two way
 
 ## Logic or knowledge
 
-The first one is logic. You start from what you have in front of you, and logic gives you an idea of how the problem could be solved. Then you test that idea. You try it, you look at the result, and when it doesn't work you use what you learned to come up with a better one. You use the [empirical method](https://en.wikipedia.org/wiki/Empirical_research) like this until the problem is solved.
+The first one is logic. You start from what you have in front of you, and logic gives you an idea of how the problem could be solved. Then you test that idea. You try it, you look at the result, and when it doesn't work you use what you learned to come up with a better one. You guide the [empirical method](https://en.wikipedia.org/wiki/Empirical_research) like this until the problem is solved.
 
 The second one is knowledge. Somebody already solved that problem and you learned how they did it, so all you have to do is repeat it.
 
 ![A brain cut in two halves, the left one full of tools, the right one open like a library](brain-logic-knowledge-ink.png)
 
 These are two different approaches, but the line between them isn't absolute. Even when nobody gave us the solution, we never start from nothing. We know how to count, we know that an object falls when we let go of it, and we know that a door that doesn't open when we push may open when we pull. All of this is knowledge too. It's so general that none of it solves a problem alone, and logic is what lets us combine it until the problem is solved.\
-The opposite case exists too, and knowledge is sometimes all we need. When someone asks us seven times eight, we don't calculate anything, because we learned at school that it makes 56. This works because the problem is tiny. As soon as a problem gets a little bigger, what we know looks more like a method than like an answer. For the longest side of a right triangle we remember the Pythagorean theorem, and we still have to put our own numbers in it. A really big problem almost never comes with a ready-made solution. What we know only covers parts of it, and logic has to connect them.
+The opposite case exists too, and knowledge is sometimes all we need. When someone asks us 7 × 8, we don't calculate anything, because we learned at school that it makes 56. This works because the problem is tiny. As soon as a problem gets a little bigger, what we know looks more like a method than like an answer. For the longest side of a right triangle we remember the Pythagorean theorem, and we still have to put our own numbers in it. A really big problem almost never comes with a ready-made solution. What we know only covers parts of it, and logic has to connect them.
 
 ## From the outside, both look the same
 
@@ -81,18 +81,20 @@ This means we have to choose what we put in the context and keep only what is re
 
 ## What it looks like with a Rubik's Cube
 
-I ran a small experiment on this with the models I have on my machine. Each model gets a shuffled [Rubik's Cube](/benchmarks/rubiks-cube/) and two tools, one to look at it and one to turn a face. In half of the runs the model also gets instructions explaining step by step how to solve a cube. In the other half it only knows what the goal is.
+I ran a small experiment on this, mostly with the models I have on my machine, and also with the Claude models, which run online. Each Claude session started from nothing. It couldn't search the web or run code, and the only tools it had were the ones of the test.\
+Each model gets a shuffled [Rubik's Cube](/benchmarks/rubiks-cube/) and two tools, one to look at it and one to turn a face. There are two versions of the test. In the first one the model also gets instructions explaining step by step how to solve a cube. In the second one it only knows what the goal is.
 
-When the instructions are in the context, most models solve the cube. It worked 79 times out of 95, and the fastest run took 17 seconds. Most of the failures come from a single family of models, which solved 1 cube out of 12.
+When the instructions are in the context, most models solve the cube. On my machine it worked 79 times out of 95, and the fastest run took 17 seconds. Most of the failures come from a single family of models, which solved 1 cube out of 12.
 
 [[bench:cube-with]]
 
-Without the instructions, the same models solved it 13 times out of 39. Some of them didn't solve a single cube anymore.
+Without the instructions, the same local models solved it 13 times out of 39. Some of them didn't solve a single cube anymore. The Claude models are the exception, since they solved almost all of their cubes both ways.
 
 [[bench:cube-with-without]]
 
-The models that succeed without instructions don't find a new way of solving a cube. In their reasoning they talk about the usual method and try to apply what they remember of it. Since they only remember parts of it, they have to fill the gaps themselves. The logic that is supposed to guide the empirical method is mostly missing, so what they do looks a lot like brute force. They try a lot, with little idea of what each try should achieve, and they undo much of what they did.\
-A model following the instructions turns about 150 faces to solve a cube. A model that succeeds without them turns between 200 and more than 2,700. One of them [solved the cube after 2,758 turns](/benchmarks/rubiks-cube/replay/?run=without-mistral5-low-dropped), when 18 were enough from where it started. Another one [needed 1 hour and 19 minutes](/benchmarks/rubiks-cube/replay/?run=without-deepseek41-none).
+The local models that succeed without instructions don't find a new way of solving a cube. In their reasoning they talk about the usual method and try to apply what they remember of it. Since they only remember parts of it, they have to fill the gaps themselves. The logic that is supposed to guide the empirical method is mostly missing, so what they do looks a lot like brute force. They try a lot, with little idea of what each try should achieve, and they undo much of what they did.\
+A local model following the instructions turns about 150 faces to solve a cube. One that succeeds without them turns between 200 and more than 2,700. One of them [solved the cube after 2,758 turns](/benchmarks/rubiks-cube/replay/?run=without-mistral5-low-dropped), when 18 were enough from where it started. Another one [needed 1 hour and 19 minutes](/benchmarks/rubiks-cube/replay/?run=without-deepseek41-none).\
+The Claude models behave differently. Three of the four solve the cube without the instructions in fewer than 120 turns. When I asked them to write the method from memory, the best answer had [39 of its 40 points](/benchmarks/rubiks-method/). They know the method much better. The instructions still save them a lot of work, since with them they write several times fewer tokens to solve the same cube.
 
 Some runs ended in a funny way. One model had the instructions in its context. It turned 39 faces in less than two minutes and announced that the cube was solved, while almost nothing was in place.
 
@@ -108,7 +110,7 @@ A third one turned almost 2,000 faces and concluded that the tools were the prob
 
 ## This isn't a ranking
 
-I'm not trying to rank these models. They are small, they were heavily compressed to fit on a single machine, and the experiment itself is small, so it doesn't say much about what each of them is worth.
+I'm not trying to rank these models. Most of them are small and were heavily compressed to fit on a single machine, and the experiment itself is small, so it doesn't say much about what each of them is worth.
 
 What interests me is to compare how the knowledge given to a model changes its results. It tells me how much I can improve the intelligence a model appears to have, only by giving it knowledge.
 
